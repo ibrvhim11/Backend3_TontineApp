@@ -1,0 +1,6 @@
+@TontineApp_HostAddress = http://localhost:5053
+
+GET {{TontineApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

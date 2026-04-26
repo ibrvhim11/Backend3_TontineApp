@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion Tontine</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <h3 class="mb-3">Gestion Tontine </h3>
+
+    <button class="btn btn-secondary mb-3" onclick="window.location.href='dashboard.html'">
+        Retour Dashboard
+    </button>
+
+    <!-- NAV -->
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#membre">Membres</button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#cotisation">Cotisations</button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#paiement">Paiements</button>
+        </li>
+    </ul>
+
+    <div class="tab-content mt-3">
+
+        <!-- MEMBRES -->
+        <div class="tab-pane fade show active" id="membre">
+
+            <h5>Ajouter Membre</h5>
+
+            <input id="name" class="form-control mb-2" placeholder="Nom">
+            <input id="email" class="form-control mb-2" placeholder="Email">
+            <input id="telephone" class="form-control mb-2" placeholder="Téléphone">
+
+            <button class="btn btn-primary" onclick="addMembre()">Ajouter</button>
+
+            <hr>
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Email</th>
+                        <th>Téléphone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableMembres"></tbody>
+            </table>
+        </div>
+
+        <!-- COTISATIONS -->
+        <div class="tab-pane fade" id="cotisation">
+
+            <h5>Ajouter Cotisation</h5>
+
+            <input id="montant" class="form-control mb-2" placeholder="Montant">
+            <input id="periode" class="form-control mb-2" placeholder="Mois (ex: Janvier)">
+
+            <button class="btn btn-success" onclick="addCotisation()">Ajouter</button>
+
+            <hr>
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Montant</th>
+                        <th>Période</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableCotisations"></tbody>
+            </table>
+        </div>
+
+        <!-- PAIEMENTS -->
+        <div class="tab-pane fade" id="paiement">
+
+            <h5>Ajouter Paiement</h5>
+
+            <input id="membreId" class="form-control mb-2" placeholder="ID Membre">
+            <input id="cotisationId" class="form-control mb-2" placeholder="ID Cotisation">
+            <input id="montantPay" class="form-control mb-2" placeholder="Montant payé">
+
+            <button class="btn btn-warning" onclick="addPaiement()">Ajouter</button>
+
+            <hr>
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Membre</th>
+                        <th>Cotisation</th>
+                        <th>Montant</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="tablePaiements"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+Ouvre dans navigateur :
+swager
+http://localhost:5053/swagger/index.html
+
+api
+http://localhost:5053/api/Membres
+http://localhost:5053/api/Cotisations
+http://localhost:5053/api/Paiements
+http://localhost:5053/api/Users
+
+
+interface web (wwwroot)
+http://localhost:5053/index.html
+http://localhost:5053/dashboard.html
+http://localhost:5053/ajout.html
